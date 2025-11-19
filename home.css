@@ -1,0 +1,328 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+  line-height: 1.6;
+}
+
+/* Header Section*/
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: sticky;
+  background: #ffffff;
+  top: 0;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #4682A9;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  color: #91C8E4;
+  font-weight: 500;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: #3e3e3e;
+}
+
+/* Slogan Section */
+.slogan {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #91C8E4;
+  color: white;
+}
+
+.slogan h1 {
+  font-size: 40px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.slogan p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+/* About Section */
+.about {
+  padding: 60px 20px;
+  margin-bottom: 10px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-content img {
+  width: 35%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-content .text {
+  flex: 1;
+}
+
+.about-content h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.about-content span {
+  color: #4682A9;
+}
+
+/* Layanan Section */
+.layanan h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.layanan p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  text-align: center;
+}
+
+.layanan-categories {
+  background: whitesmoke;
+  border-radius: 10px;
+  margin-bottom: 5%;
+  padding: 20px 12px;
+  box-sizing: border-box;
+  transition: 0.5s;
+}
+
+.layanan-categories h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.layanan-categories:hover {
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+}
+
+/*Harga Section*/
+.pricing h2 {
+  color: #769fcd;
+  font-family: "Montserrat", sans-serif;
+  font-size: 45px;
+  margin-bottom: 20px;
+  padding: 15px;
+  text-align: center;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin: auto;
+  padding: 10px 20px;
+}
+
+.card {
+  background-color: whitesmoke;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  max-width: 300px;
+  padding: 10px 20px;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-family: "Montserrat", sans-serif;
+  color: #749BC2;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.price {
+  font-family: "Montserrat", sans-serif;
+  color: #749BC2;
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.card li {
+  font-family: "Montserrat", sans-serif;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+/*Testimoni Section*/
+.testimoni h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 30px;
+  text-align: center;
+}
+
+.testimoni h3 span {
+  color: #4682A9;
+}
+
+.testimoni p{
+  font-family: "Montserrat", sans-serif;
+  color: #333;
+  font-size: 15px;
+  text-align: center;
+}
+
+.container-testimoni {
+  display: flex;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding-inline: 50px;
+  gap: 20px;
+}
+
+.card-testimoni {
+  display: flex;
+  max-width: 1100px;
+  margin: 50px auto;
+  flex-direction: column;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.card-text {
+  font-size: 15px;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+}
+
+.details img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid black;
+  margin-right: 10px;
+}
+
+.name {
+  font-size: 13px;
+}
+
+.username {
+  color: #3e3e3e;
+  font-size: 11px;
+}
+
+/*Kontak Section*/
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.contacts img {
+  width: 35%;
+  border-radius: 5px;
+  margin: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contacts-text {
+  flex: 1;
+}
+
+.contacts h2 {
+  font-size: 35px;
+  font-weight: bold;
+  padding: 15px;
+}
+
+.contacts h3 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.contacts a {
+  text-decoration: none;
+  color: #3e3e3e;
+}
+
+.contacts a:hover {
+  color: black;
+}
+
+.contacts p {
+  font-size: 15px;
+  color: #3e3e3e;
+}
+
+.contacts span {
+  font-size: 15px;
+  color: #4682A9;
+}
+
+/* Footer Section */
+footer {
+  background-color: #91C8E4;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+footer h3 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #d9fdf9;
+}
